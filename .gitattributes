@@ -1,5 +1,6 @@
-# 统一以 LF 存入仓库，检出时按平台转换，避免 CRLF/LF 混用造成整文件 diff
-* text=auto
+# 统一以 LF 存入仓库和检出，避免 CRLF/LF 混用触发 git 警告或整文件 diff
+# eol=lf 会覆盖系统级的 core.autocrlf=true，换机器也不会再出现换行符警告
+* text=auto eol=lf
 
 *.bat text eol=crlf
 *.cmd text eol=crlf
